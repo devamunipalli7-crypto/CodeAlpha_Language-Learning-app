@@ -1,0 +1,60 @@
+.<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Language Learner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Language Learner</h1>
+      <select id="languageSelect">
+        <option value="es">Spanish</option>
+        <option value="fr">French</option>
+        <option value="de">German</option>
+      </select>
+    </header>
+
+    <main>
+      <!-- Tabs: Vocabulary, Grammar, Quiz -->
+      <div class="tabs">
+        <button class="tab-button active" data-tab="vocabulary">Vocabulary</button>
+        <button class="tab-button" data-tab="grammar">Grammar</button>
+        <button class="tab-button" data-tab="quiz">Quiz</button>
+      </div>
+
+      <!-- Vocabulary Flashcards -->
+      <div id="vocabulary" class="tab-content active">
+        <div class="card">
+          <h2 id="word">hola</h2>
+          <p id="translation">hello</p>
+          <button id="speakBtn">🔊 Pronounce</button>
+        </div>
+        <div class="card-controls">
+          <button id="prevBtn">Previous</button>
+          <button id="nextBtn">Next</button>
+        </div>
+      </div>
+
+      <!-- Grammar placeholder -->
+      <div id="grammar" class="tab-content">
+        <h2>Basic Grammar Rules</h2>
+        <p>Here we’ll show grammar lessons for the selected language.</p>
+      </div>
+
+      <!-- Quiz -->
+      <div id="quiz" class="tab-content">
+        <h2>Quiz</h2>
+        <p id="quizQuestion"></p>
+        <div id="quizOptions"></div>
+        <p id="quizResult"></p>
+        <button id="nextQuizBtn">Next Question</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
